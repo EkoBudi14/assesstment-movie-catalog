@@ -58,12 +58,16 @@ com.example.movie_catalog
 
 ### Setup
 
-1. Get a TMDB API key (v3) at https://www.themoviedb.org/settings/api.
-2. Open `local.properties` in the project root and add:
-   ```properties
-   API_KEY=your_tmdb_api_key
-   ```
-3. Sync Gradle.
-4. Run the `app` configuration on an emulator or device.
+1. Clone the repo and open it in Android Studio.
+2. Sync Gradle.
+3. Run the `app` configuration on an emulator or device.
 
-> `local.properties` is git-ignored, so the API key is never committed.
+A default TMDB API key is already included in `app/build.gradle.kts`, so the app runs without extra setup.
+
+To use your own key instead, get one (v3) at https://www.themoviedb.org/settings/api and add it to `local.properties` in the project root:
+
+```properties
+API_KEY=your_tmdb_api_key
+```
+
+A key in `local.properties` overrides the default key.
